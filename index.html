@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lahore Tech Startup</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:#0f172a;
+    color:white;
+    padding:1rem 2rem;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-weight:bold;
+    font-size:1.3rem;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:1.5rem;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+/* HERO SECTION */
+.hero{
+    background:#f1f5f9;
+    padding:4rem 2rem;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:2rem;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    max-width:600px;
+    margin:0 auto;
+}
+
+/* SERVICES */
+.services{
+    padding:3rem 2rem;
+    display:flex;
+    gap:2rem;
+    justify-content:center;
+}
+
+.card{
+    background:white;
+    padding:2rem;
+    border-radius:0.5rem;
+    box-shadow:0 0.5rem 1rem rgba(0,0,0,0.08);
+    flex:1;
+    max-width:300px;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:1rem;
+}
+
+/* 📱 MOBILE */
+@media (max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:1rem;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        width:100%;
+    }
+
+    .services{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">LahoreTech</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<main>
+
+<section class="hero">
+    <h1>Innovating the Future from Lahore</h1>
+    <p>We build scalable web applications and digital solutions for startups and enterprises across Pakistan.</p>
+</section>
+
+<section class="services">
+    <div class="card">
+        <h3>Web Development</h3>
+        <p>Modern, responsive websites and web apps.</p>
+    </div>
+
+    <div class="card">
+        <h3>Cloud Solutions</h3>
+        <p>Secure and scalable cloud infrastructure.</p>
+    </div>
+
+    <div class="card">
+        <h3>AI Integration</h3>
+        <p>Smart automation and AI-driven products.</p>
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 LahoreTech Startup</p>
+</footer>
+
+</body>
+</html>
